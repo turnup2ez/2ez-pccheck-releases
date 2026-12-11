@@ -38,7 +38,7 @@ No one remotes in to a player's PC. The most you get is the player's Discord scr
 4. Optional match window: set the **Round match window** (your PC's time, like `18:00-19:00`) before you make a
    round's links.
 5. The player's row updates as they open the page, download, and run the check. When the report arrives it shows
-   **Verified** and a **challenge code**. The player reads the code on their screen; it must match. Check the
+   **Verified** and a **report code**. The player reads the code on their screen; it must match. Check the
    **PC** name too: the player can show it on the screenshare under Settings > System > About.
 
 ### What the player does (their link page shows these steps)
@@ -46,7 +46,8 @@ No one remotes in to a player's PC. The most you get is the player's Discord scr
 2. Clicks **Download the check**. If the browser warns, they keep the file.
 3. Opens `2EZ-PCCheck-<code>.exe`. If Windows says it protected the PC: **More info → Run anyway**.
 4. Clicks **Yes** on the admin prompt, reads the list of what it checks, and types `AGREE`.
-5. Reads the challenge code out loud, then waits. The check deletes itself when the report is sent.
+5. Waits about 2 minutes. When the window says **Report received**, reads the report code out loud, then presses
+   Enter. The check deletes itself when that window closes.
 
 If the check asks the player to paste a link, they paste the address of the page they downloaded it from.
 
