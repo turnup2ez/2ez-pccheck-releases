@@ -33,7 +33,7 @@ No one remotes in to a player's PC. The most you get is the player's Discord scr
 1. Run `tailscale funnel status` and make sure the Funnel is on.
 2. Double-click `start-desk.cmd`. It opens 2EZ Desk, the checker's window. Leave its console open all event:
    closing it stops the receiver. The Desk says whether players can reach you.
-3. Type a player's name and click **Make link**. The link is copied. Send it to that player only (Discord DM).
+3. Under **Request PC Check**, type the player's gamertag and click **Create link**. The link is copied. Send it to that player only (Discord DM).
    Each link takes one report and lasts 30 minutes.
 4. Optional match window: set the **Round match window** (your PC's time, like `18:00-19:00`) before you make a
    round's links.
