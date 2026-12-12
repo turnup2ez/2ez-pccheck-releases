@@ -26,17 +26,19 @@ No one remotes in to a player's PC. The most you get is the player's Discord scr
    tailscale funnel status
    ```
    The status shows your address, `https://<your-pc>.<your-tailnet>.ts.net`, proxying to `http://127.0.0.1:8787`.
-3. Open `start-desk.cmd` in Notepad and put that address on the `PUBLIC_URL` line. (`start-event-receiver.cmd`
-   is the same receiver as a console only; edit it too if you use it.)
+3. Double-click `start-desk.cmd` and paste that address when it asks. It is saved in `receiver-url.txt` beside
+   the kit, so later starts are one click. To change it, delete `receiver-url.txt`.
 
 ## Check day
 1. Run `tailscale funnel status` and make sure the Funnel is on.
 2. Double-click `start-desk.cmd`. It opens 2EZ Desk, the checker's window. Leave its console open all event:
    closing it stops the receiver. The Desk says whether players can reach you.
-3. Under **Request PC Check**, type the player's gamertag and click **Create link**. The link is copied. Send it to that player only (Discord DM).
-   Each link takes one report and lasts 30 minutes.
-4. Optional match window: set the **Round match window** (your PC's time, like `18:00-19:00`) before you make a
-   round's links.
+3. **Round settings**: pick the round's date, start time and length (your PC's time) and click **Set round**
+   before you make that round's links. The round shows at the top of the page.
+4. **New check**: type the player's gamertag and click **Create link**. The link is copied. Send it to that player
+   only (Discord DM). **Different match time for this player** sets a window for that link only. Each link takes
+   one report. Its 30 minutes start when the player opens the page (a Discord preview does not count); a link
+   nobody opens expires after 2 hours.
 5. The player's row updates as they open the page, download, and run the check. When the report arrives it shows
    **Verified** and a **report code**. The player reads the code on their screen; it must match. Check the
    **PC** name too: the player can show it on the screenshare under Settings > System > About.
@@ -45,9 +47,10 @@ No one remotes in to a player's PC. The most you get is the player's Discord scr
 1. Shares their **whole screen** on Discord.
 2. Clicks **Download the check**. If the browser warns, they keep the file.
 3. Opens `2EZ-PCCheck-<code>.exe`. If Windows says it protected the PC: **More info → Run anyway**.
-4. Clicks **Yes** on the admin prompt, reads the list of what it checks, and types `AGREE`.
-5. Waits about 2 minutes. When the window says **Report received**, reads the report code out loud, then presses
-   Enter. The check deletes itself when that window closes.
+4. Clicks **Yes** on the admin prompt, reads what it checks and what it does not collect in the 2EZ window, and
+   types `AGREE`.
+5. Waits about 2 minutes. When the window says **Read your code**, reads the report code out loud, then closes
+   the window. The check deletes itself.
 
 If the check asks the player to paste a link, they paste the address of the page they downloaded it from.
 
